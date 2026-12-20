@@ -1,0 +1,6 @@
+res://scripts/test_map.gd
+res://scripts/debug_respawner.gd
+res://scripts/exit_assignment.gd
+res://scripts/person.gd
+res://scenes/person.tscn
+res://scenes/test_map.tscn

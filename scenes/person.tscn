@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c8ucj6sxn5c8f"]
+
+[ext_resource type="Script" uid="uid://dopceo550kt1i" path="res://scripts/person.gd" id="1_c62xm"]
+
+[node name="Person" type="Node2D" unique_id=120944757]
+script = ExtResource("1_c62xm")
+draw_radius_px = 10.0

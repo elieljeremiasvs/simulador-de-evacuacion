@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dt07pmy3jbhki"]
+
+[ext_resource type="Script" uid="uid://kbdypu502itj" path="res://scripts/test_map.gd" id="1_6ulkd"]
+[ext_resource type="Script" uid="uid://bf6tgp1irgla7" path="res://scripts/debug_respawner.gd" id="2_57l66"]
+[ext_resource type="PackedScene" uid="uid://c8ucj6sxn5c8f" path="res://scenes/person.tscn" id="3_p21b5"]
+
+[node name="TestMap" type="Node2D" unique_id=393657932]
+script = ExtResource("1_6ulkd")
+person_count = 10
+person_scene = ExtResource("3_p21b5")
+
+[node name="DebugRespawner" type="Node" parent="." unique_id=1918416196]
+script = ExtResource("2_57l66")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1116657332]
+anchor_mode = 0
+zoom = Vector2(4, 4)
+
+[node name="Exit1" type="Marker2D" parent="." unique_id=666281697 groups=["exits"]]
+position = Vector2(240, -2)
+
+[node name="ColorRect" type="ColorRect" parent="Exit1" unique_id=1432696082]
+offset_right = 40.0
+offset_bottom = 10.0
+color = Color(0.96862745, 0, 0.6039216, 1)
+
+[node name="Exit2" type="Marker2D" parent="." unique_id=1983872690 groups=["exits"]]
+position = Vector2(9, 112)
+rotation = 1.5707964
+
+[node name="ColorRect" type="ColorRect" parent="Exit2" unique_id=212239061]
+offset_right = 40.0
+offset_bottom = 10.0
+color = Color(0.96862745, 0, 0.6039216, 1)
